@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mochi fit🍡 - HK Diet Planner</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'mochi-pink': '#FFC0CB',
+              'mochi-pink-dark': '#FF9EAA',
+              'mochi-yellow': '#FFF9C4',
+              'mochi-yellow-dark': '#FDE047',
+              'mochi-text': '#5D5D5D',
+              // Male Theme Colors
+              'gym-blue': '#3B82F6',
+              'gym-dark': '#1E293B',
+              'gym-slate': '#F1F5F9',
+              // Retro Colors
+              'retro-green-bg': '#9ea73c',
+              'retro-green-dark': '#4b5c15',
+            },
+            fontFamily: {
+              sans: ['"Nunito"', 'sans-serif', 'system-ui'],
+              pixel: ['"VT323"', 'monospace'],
+            },
+            animation: {
+              'fade-in': 'fadeIn 0.5s ease-out',
+              'fade-in-up': 'fadeInUp 0.5s ease-out',
+              'pixel-run': 'pixelRun 0.6s steps(2) infinite',
+              'pixel-bounce': 'pixelBounce 0.6s steps(2) infinite',
+              'bg-scroll': 'bgScroll 2s linear infinite',
+              'cloud-move': 'cloudMove 8s linear infinite',
+            },
+            keyframes: {
+              fadeIn: {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              },
+              fadeInUp: {
+                '0%': { opacity: '0', transform: 'translateY(20px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              },
+              pixelRun: {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-4px)' },
+              },
+              pixelBounce: {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-6px)' },
+              },
+              bgScroll: {
+                '0%': { backgroundPosition: '0 0' },
+                '100%': { backgroundPosition: '-40px 0' },
+              },
+              cloudMove: {
+                '0%': { transform: 'translateX(100%)' },
+                '100%': { transform: 'translateX(-100%)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=VT323&display=swap" rel="stylesheet">
+    
+    <!-- Leaflet Map CSS & JS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0"
+  }
+}
+</script>
+</head>
+  <body class="text-mochi-text min-h-screen flex flex-col">
+    <div id="root" class="flex-grow flex flex-col"></div>
+  </body>
+</html>
